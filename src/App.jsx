@@ -60,6 +60,7 @@ function LotusMark({ className = 'w-8 h-8' }) {
     </svg>
   );
 }
+
 function InstagramIcon({ className = 'w-4 h-4' }) {
   return (
     <svg
@@ -209,16 +210,16 @@ export default function App() {
       {/* Navbar */}
       <header className="sticky top-0 z-30 backdrop-blur-md bg-harmony-bg/90 border-b border-harmony-nude">
         <div className="max-w-6xl mx-auto px-5 h-20 flex items-center justify-between">
-          <a href="#" className="flex items-center gap-3 text-harmony-ink">
-            <LotusMark className="w-9 h-9 text-harmony-gold" />
-            <div className="leading-none">
-              <span className="block font-serif text-lg tracking-[0.18em] uppercase">
-                Harmony Balance
-              </span>
-              <span className="block text-[10px] tracking-[0.25em] uppercase text-harmony-muted mt-1">
-                Estética Integral
-              </span>
-            </div>
+          <a
+            href="#"
+            className="flex items-center gap-3 text-harmony-ink"
+            translate="no"
+          >
+            <img
+              src="/Logo.png"
+              alt="Harmony Balance — Estética Integral"
+              className="h-12 sm:h-14 w-auto object-contain rounded-md"
+            />
           </a>
 
           <nav className="hidden md:flex items-center gap-8 text-sm text-harmony-muted">
