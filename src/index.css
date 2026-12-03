@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-harmony-bg: #FAF7F2;
+  --color-harmony-surface: #EFE7DC;
+  --color-harmony-nude: #E2D4C3;
+  --color-harmony-gold: #B89768;
+  --color-harmony-gold-dark: #967649;
+  --color-harmony-ink: #2E2620;
+  --color-harmony-muted: #6E6259;
+
+  --font-serif: "Cormorant Garamond", serif;
+  --font-script: "Alex Brush", cursive;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-harmony-bg);
+    color: var(--color-harmony-ink);
+    font-family: var(--font-sans);
+  }
+}
